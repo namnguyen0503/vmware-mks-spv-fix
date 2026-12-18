@@ -1,0 +1,4 @@
+*.so
+*.o
+*.log
+VkLayer_vmware_spv_fix.json
